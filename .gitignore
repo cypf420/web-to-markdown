@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.scrape-manifest.json
+*.diff
+*.bak
+.venv/

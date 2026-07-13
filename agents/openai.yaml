@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web to Markdown"
+  short_description: "Safely crawl and update web content as local Markdown"
+  default_prompt: "Use $scrape-web-to-markdown to safely archive public web pages as Markdown with metadata and local images."
